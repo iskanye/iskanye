@@ -1,0 +1,11 @@
+:root {
+  background-color: var(--bg-color);
+  background-attachment: fixed;
+}
+
+:root,
+.overlay::before {
+  background-image: var(--stars-near, none), var(--stars-far, none);
+  background-position: 0 var(--stars-near-y, 0px), 0 var(--stars-far-y, 0px);
+  background-repeat: repeat;
+}
