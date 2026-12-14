@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,18 +16,18 @@
 
   <body class="page">
     <header class="header fullscreen overlay">
-      <img class="header__img" src="images/background.jpg" />
+      <img class="header__img" src="images/background.jpg" alt="" />
       <h1 class="title">iskanye | fullstack dev</h1>
       <p class="header__text">
         one to cut, one to seal
         <br />honor is in the heart, not the name. <br /><br />
-        RTU MIREA student | backend Yandex intern <br />Golang and .NET adept
+        Junior+ Backend Developer at Yandex <br />RTU MIREA student | Go and .NET
       </p>
       <div class="header__text undertoned">former gamedev</div>
     </header>
     <main class="main">
       <section class="section fullscreen overlay">
-        <h2 class="section__header">Techonological stack</h2>
+        <h2 class="section__header">Technology stack</h2>
 
         <div>
           <a class="icons-link" href="https://skillicons.dev">
@@ -59,70 +59,63 @@
         </div>
       </section>
 
-      <section class="section fullscreen overlay">
+      <section class="section section--projects fullscreen overlay">
         <h2 class="section__header">Selected projects</h2>
 
         <ul class="project-list">
           <li class="project">
-            <a
-              class="project-link"
-              href="https://github.com/iskanye/mirea-queue"
-              >MIREA Queue</a
-            >
-            <p class="project-description">
-              Telegram bot for managing queue for practice assignments
-            </p>
+            <a class="project-link" href="https://github.com/iskanye/mirea-queue">
+              <span class="project-title">MIREA Queue</span>
+              <span class="project-description">Telegram bot for course queues, synced with the university timetable</span>
+            </a>
           </li>
           <li class="project">
-            <a
-              class="project-link"
-              href="https://github.com/iskanye/utilities-payment"
-              >Utilities Payment</a
-            >
-            <p class="project-description">
-              Simulation of utilities payment service using Golang with
-              microservices architecture
-            </p>
+            <a class="project-link" href="https://github.com/iskanye/utilities-payment">
+              <span class="project-title">Utilities Payment</span>
+              <span class="project-description">Utility payment simulator built with Go microservices</span>
+            </a>
           </li>
           <li class="project">
-            <a
-              class="project-link"
-              href="https://github.com/iskanye/terminal-emulator"
-              >Terminal Emulator</a
-            >
-            <p class="project-description">
-              Unix terminal emulator with GUI written on Golang using
-              <a href="https://gioui.org/">GioUI</a>
-            </p>
+            <a class="project-link" href="https://github.com/iskanye/avito-tech-internship">
+              <span class="project-title">PR Reviewer Assignment</span>
+              <span class="project-description">Go service for assigning pull request reviewers</span>
+            </a>
           </li>
           <li class="project">
-            <a
-              class="project-link"
-              href="https://github.com/iskanye/vkrum-project"
-              >VKRuM Project</a
-            >
-            <p class="project-description">Game for VKRuM 2025 hackaton</p>
+            <a class="project-link" href="https://github.com/iskanye/terminal-emulator">
+              <span class="project-title">Terminal Emulator</span>
+              <span class="project-description">Desktop Unix terminal simulator built with Go and Gio</span>
+            </a>
           </li>
           <li class="project">
-            <a
-              class="project-link"
-              href="https://github.com/iskanye/bobs-return-plus"
-              >Bob`s Return+</a
-            >
-            <p class="project-description">
-              Canceled game based on animated Internet series
-            </p>
+            <a class="project-link" href="https://github.com/iskanye/url-shortener">
+              <span class="project-title">URL Shortener</span>
+              <span class="project-description">ASP.NET Core API for short links and redirects</span>
+            </a>
           </li>
-
           <li class="project">
-            <a
-              class="project-link"
-              href="https://github.com/iskanye/fractal-viewer"
-              >Fractal Viewer</a
-            >
-            <p class="project-description">
-              Simple program for rendering Mandelbrot and Julia set fractals
-            </p>
+            <a class="project-link" href="https://github.com/iskanye/office-furniture">
+              <span class="project-title">Wholesale Inventory</span>
+              <span class="project-description">Inventory and reservations for an office furniture warehouse</span>
+            </a>
+          </li>
+          <li class="project">
+            <a class="project-link" href="https://github.com/iskanye/fractal-viewer">
+              <span class="project-title">Fractal Viewer</span>
+              <span class="project-description">GPU-accelerated viewer for Mandelbrot and Julia sets</span>
+            </a>
+          </li>
+          <li class="project">
+            <a class="project-link" href="https://github.com/iskanye/vkrum-project">
+              <span class="project-title">VKRuM Project</span>
+              <span class="project-description">Game built for the VKRuM 2025 hackathon</span>
+            </a>
+          </li>
+          <li class="project">
+            <a class="project-link" href="https://github.com/iskanye/bobs-return-plus">
+              <span class="project-title">Bob’s Return+</span>
+              <span class="project-description">Archived Unity game prototype based on an animated web series</span>
+            </a>
           </li>
         </ul>
       </section>
@@ -134,7 +127,7 @@
       </div>
       <ul class="contacts-list">
         <li>
-          <a class="contact-link" href="https://t.me/su_babasi">
+          <a class="contact-link" href="https://t.me/su_babasi" aria-label="Telegram">
             <img id="tg" src="images/Classic Filled Black.svg" />
           </a>
         </li>
